@@ -1,0 +1,151 @@
+/* Reset + Fonts */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Container */
+  .container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(135deg, #4b6b8f, #1e2a38);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  /* Heading */
+  h1 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  h1 i {
+    color: #00ffcc;
+    animation: pulse 1.5s infinite;
+  }
+  
+  /* Textarea */
+  textarea {
+    width: 80%;
+    max-width: 700px;
+    height: 200px;
+    margin: 20px 0;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+    font-size: 1rem;
+    background: #ffffff;
+    color: #333;
+    resize: none;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+  }
+  
+  textarea:focus {
+    border: 2px solid #00ffcc;
+    box-shadow: 0 0 12px #00ffccaa;
+  }
+  
+  /* Row */
+  .row {
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  
+  /* Dropdown */
+  select {
+    flex: 1;
+    min-width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    padding: 0 12px;
+    font-size: 16px;
+    background: #f2f2f2;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  select:hover {
+    background-color: #e6e6e6;
+    transform: scale(1.02);
+  }
+  
+  /* Buttons */
+  button {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: #fff;
+    border: none;
+    padding: 0 22px;
+    cursor: pointer;
+    border-radius: 12px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0, 123, 255, 0.3);
+  }
+  
+  button i {
+    font-size: 1.2rem;
+  }
+  
+  button:hover {
+    background: linear-gradient(135deg, #0056b3, #004080);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.5);
+  }
+  
+  button:active {
+    transform: scale(0.97);
+  }
+  
+  /* Pulse animation for mic icon */
+  @keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.2); opacity: 0.6; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    textarea {
+      width: 95%;
+      height: 180px;
+    }
+    .row {
+      flex-direction: column;
+      gap: 12px;
+    }
+    select, button {
+      width: 90%;
+    }
+  }
+  

@@ -1,0 +1,152 @@
+/* Reset & global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f9f9f9, #e3e3e3);
+}
+
+/* Card container */
+.card {
+  background: #f5f5f5;
+  width: 20rem;
+  border-radius: 1.5rem;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 12px 12px 24px #d0d0d0, -12px -12px 24px #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 20px 20px 42px #c8c8c8, -20px -20px 42px #ffffff;
+}
+
+/* Profile image */
+.picture {
+  width: 130px;
+  height: 130px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.5s ease;
+}
+
+.picture img {
+  width: 100%;
+  border-radius: 50%;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.card:hover .picture img {
+  transform: scale(0.9);
+  box-shadow: 0 0 0 8px #f5f5f5;
+}
+
+/* Text content */
+.main-content .name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+  text-transform: uppercase;
+  color: #222;
+}
+
+.main-content .title {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.main-content span {
+  font-size: 0.85rem;
+  color: #444;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* Social links */
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+}
+
+.social li {
+  list-style: none;
+}
+
+.social li a {
+  text-decoration: none;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #1f1b1b;
+  color: #fff;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.social li a:hover {
+  background: #fff;
+  color: #1f1b1b;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Skills section */
+.skills {
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.skills h6 {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  text-decoration: none;
+  list-style-type: none;
+}
+
+.skills ul li {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  background: #eee;
+  transition: all 0.3s ease;
+ text-decoration: none;
+}
+
+.skills ul li:hover {
+  background: #1f1b1b;
+  color: #fff;
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .card {
+    width: 90%;
+    padding: 1.5rem;
+  }
+}
